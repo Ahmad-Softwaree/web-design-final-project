@@ -1,0 +1,478 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Zagros Robotics Challenge 2027: a two-day student robotics tournament in Erbil with five competitions and free workshops.">
+  <title>Zagros Robotics Challenge 2027</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body id="top">
+
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="logo" href="#top">
+        <span class="logo-mark">ZRC</span>
+        <span class="logo-text">Robotics Challenge</span>
+      </a>
+
+      <input type="checkbox" id="menu-toggle" class="menu-toggle" aria-label="Open the menu">
+      <label for="menu-toggle" class="menu-button">&#9776; Menu</label>
+      <label for="menu-toggle" class="menu-backdrop"><span class="sr-only">Close the menu</span></label>
+
+      <nav class="site-nav" aria-label="Main">
+        <label for="menu-toggle" class="menu-close">&#10005; Close</label>
+        <ul class="nav-list">
+          <li><a href="#about">About</a></li>
+          <li><a href="#events">Events</a></li>
+          <li><a href="#schedule">Schedule</a></li>
+          <li><a href="#register">Register</a></li>
+          <li><a href="#faq">FAQ</a></li>
+          <li><a href="#venue">Venue</a></li>
+        </ul>
+
+        <fieldset class="theme-switch">
+          <legend>Theme</legend>
+          <input type="radio" name="theme" id="theme-auto" checked>
+          <label for="theme-auto">Auto</label>
+          <input type="radio" name="theme" id="theme-light">
+          <label for="theme-light">Light</label>
+          <input type="radio" name="theme" id="theme-dark">
+          <label for="theme-dark">Dark</label>
+        </fieldset>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+    <section class="hero" aria-labelledby="hero-title">
+      <p class="hero-badge">Free entry<br>for spectators</p>
+      <div class="hero-content">
+        <p class="hero-date">12 &ndash; 13 February 2027 &middot; Erbil, Kurdistan Region</p>
+        <h1 id="hero-title">Zagros Robotics Challenge</h1>
+        <p class="hero-tagline">Thirty-two student teams, five competitions and one weekend to find out whose robot is the smartest in the region.</p>
+        <div class="hero-buttons">
+          <a class="btn btn-primary" href="#register">Register now</a>
+          <a class="btn btn-ghost" href="#schedule">See the schedule</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="section">
+      <div class="container about-layout">
+        <div class="about-text">
+          <h2>About the challenge</h2>
+          <p>The Zagros Robotics Challenge is a two-day tournament for university and high-school students who like to build things that move. Teams of two to five bring a robot they designed, wired and programmed themselves, and test it against others in the arena.</p>
+          <p>You do not need a robot to join in. Spectators can watch every match for free, and the workshop labs are open to anyone who wants to solder a first circuit or write a first line of Arduino code.</p>
+
+          <ul class="stats">
+            <li><strong>2</strong> days</li>
+            <li><strong>5</strong> competitions</li>
+            <li><strong>32</strong> teams</li>
+            <li><strong>300</strong> seats</li>
+          </ul>
+        </div>
+
+        <figure class="about-figure">
+          <img src="images/arena.svg" alt="Spectators watching two small robots compete in a lit sports hall" width="800" height="600">
+          <figcaption>Arena A seats 300 people around the main competition table.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section id="events" class="section section-alt">
+      <div class="container">
+        <h2>Competitions and activities</h2>
+        <p class="section-intro">Enter one competition or all five. Every team is guaranteed at least three matches.</p>
+
+        <ul class="card-grid">
+          <li class="card card-featured">
+            <article class="card-inner">
+              <img src="images/sumo.svg" alt="Two box-shaped robots pushing each other on a round black ring" width="800" height="600">
+              <div class="card-body">
+                <h3>Sumo Bots</h3>
+                <p class="card-role">Headline competition &middot; Arena B</p>
+                <p>Two autonomous robots, one ring, three minutes. The first robot pushed over the white line loses the round. Robots must weigh under 3&nbsp;kg and find their opponent with their own sensors: no remote controls allowed. The final is the last match of the weekend.</p>
+              </div>
+            </article>
+          </li>
+          <li class="card">
+            <article class="card-inner">
+              <img src="images/line.svg" alt="A small robot driving along a curved black line towards a finish sign" width="800" height="600">
+              <div class="card-body">
+                <h3>Line Follower</h3>
+                <p class="card-role">Speed race &middot; Arena A</p>
+                <p>Follow a 12-metre black line with sharp turns and gaps. The fastest clean lap wins.</p>
+              </div>
+            </article>
+          </li>
+          <li class="card">
+            <article class="card-inner">
+              <img src="images/maze.svg" alt="A tiny robot finding its way through the walls of a maze" width="800" height="600">
+              <div class="card-body">
+                <h3>Maze Solver</h3>
+                <p class="card-role">Autonomous navigation &middot; Arena A</p>
+                <p>Your robot explores an unknown maze, remembers it, then runs the shortest path.</p>
+              </div>
+            </article>
+          </li>
+          <li class="card">
+            <article class="card-inner">
+              <img src="images/football.svg" alt="Two robots chasing a ball on a small green football pitch" width="800" height="600">
+              <div class="card-body">
+                <h3>Robot Football</h3>
+                <p class="card-role">Team game &middot; Arena B</p>
+                <p>Two remote-controlled robots per side, two halves of four minutes, and a lot of noise.</p>
+              </div>
+            </article>
+          </li>
+          <li class="card">
+            <article class="card-inner">
+              <img src="images/drone.svg" alt="A quadcopter drone flying between two coloured hoops" width="800" height="600">
+              <div class="card-body">
+                <h3>Drone Obstacle Course</h3>
+                <p class="card-role">Piloting &middot; Arena A</p>
+                <p>Fly a mini drone through hoops and tunnels inside a netted cage. Time penalties for every touch.</p>
+              </div>
+            </article>
+          </li>
+          <li class="card">
+            <article class="card-inner">
+              <img src="images/workshop.svg" alt="A green circuit board with a chip and a soldering iron" width="800" height="600">
+              <div class="card-body">
+                <h3>Workshop Labs</h3>
+                <p class="card-role">Hands-on sessions &middot; Lab 1 and 2</p>
+                <p>Five free workshops on Arduino, sensors, soldering, 3D printing and computer vision.</p>
+              </div>
+            </article>
+          </li>
+          <li class="card">
+            <article class="card-inner">
+              <img src="images/showcase.svg" alt="A robot standing on a stage under three spotlights" width="800" height="600">
+              <div class="card-body">
+                <h3>Freestyle Showcase</h3>
+                <p class="card-role">Open category &middot; Main stage</p>
+                <p>No rules, no opponent. Show the judges anything you built and explain how it works.</p>
+              </div>
+            </article>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="schedule" class="section">
+      <div class="container">
+        <h2>Schedule</h2>
+        <p class="section-intro">Doors open at 08:30 on both days. All times are local Erbil time.</p>
+
+        <ul class="legend">
+          <li><span class="swatch match"></span> Match</li>
+          <li><span class="swatch workshop"></span> Workshop</li>
+          <li><span class="swatch ceremony"></span> Ceremony</li>
+          <li><span class="swatch break"></span> Break</li>
+        </ul>
+
+        <div class="table-scroll" tabindex="0" role="region" aria-label="Schedule table, scroll sideways to see all columns">
+          <table class="schedule">
+            <caption>Zagros Robotics Challenge 2027 timetable, 12 and 13 February</caption>
+            <colgroup>
+              <col class="col-day">
+              <col class="col-time">
+            </colgroup>
+            <colgroup span="2" class="col-arena"></colgroup>
+            <colgroup span="2" class="col-lab"></colgroup>
+            <thead>
+              <tr>
+                <th scope="col" rowspan="2">Day</th>
+                <th scope="col" rowspan="2">Time</th>
+                <th scope="colgroup" colspan="2">Competitions</th>
+                <th scope="colgroup" colspan="2">Workshops</th>
+              </tr>
+              <tr>
+                <th scope="col">Arena A</th>
+                <th scope="col">Arena B</th>
+                <th scope="col">Lab 1</th>
+                <th scope="col">Lab 2</th>
+              </tr>
+            </thead>
+
+            <tbody>
+              <tr>
+                <th scope="rowgroup" rowspan="7" class="day">Friday<br>12 Feb</th>
+                <th scope="row">09:00</th>
+                <td colspan="4" class="ceremony">Opening ceremony and robot inspection</td>
+              </tr>
+              <tr>
+                <th scope="row">09:30</th>
+                <td class="match">Line Follower: heats</td>
+                <td class="match">Sumo Bots: group stage 1</td>
+                <td rowspan="2" class="workshop">Arduino from zero<br><small>3 hours, bring a laptop</small></td>
+                <td rowspan="2" class="workshop">3D printing a chassis<br><small>3 hours</small></td>
+              </tr>
+              <tr>
+                <th scope="row">11:00</th>
+                <td class="match">Line Follower: semi-finals</td>
+                <td class="match">Sumo Bots: group stage 2</td>
+              </tr>
+              <tr>
+                <th scope="row">12:30</th>
+                <td colspan="4" class="break">Lunch break</td>
+              </tr>
+              <tr>
+                <th scope="row">13:30</th>
+                <td class="match">Maze Solver: heats</td>
+                <td class="match">Sumo Bots: quarter-finals</td>
+                <td rowspan="2" class="workshop">Sensors and PID control<br><small>3 hours</small></td>
+                <td class="break">Free practice tables</td>
+              </tr>
+              <tr>
+                <th scope="row">15:00</th>
+                <td class="match">Maze Solver: semi-finals</td>
+                <td class="match">Sumo Bots: semi-finals</td>
+                <td class="workshop">Soldering clinic</td>
+              </tr>
+              <tr>
+                <th scope="row">16:30</th>
+                <td colspan="4" class="ceremony">Day one results and team photo</td>
+              </tr>
+            </tbody>
+
+            <tbody>
+              <tr>
+                <th scope="rowgroup" rowspan="6" class="day">Saturday<br>13 Feb</th>
+                <th scope="row">09:00</th>
+                <td rowspan="2" class="match">Drone Obstacle Course: all heats<br><small>3 hours</small></td>
+                <td class="match">Robot Football: groups</td>
+                <td rowspan="2" class="workshop">Computer vision with a webcam<br><small>3 hours</small></td>
+                <td class="ceremony">Freestyle judging 1</td>
+              </tr>
+              <tr>
+                <th scope="row">10:30</th>
+                <td class="match">Robot Football: semi-finals</td>
+                <td class="ceremony">Freestyle judging 2</td>
+              </tr>
+              <tr>
+                <th scope="row">12:00</th>
+                <td colspan="4" class="break">Lunch break</td>
+              </tr>
+              <tr>
+                <th scope="row">13:00</th>
+                <td class="match">Finals: Line Follower and Maze Solver</td>
+                <td class="match">Final: Robot Football</td>
+                <td colspan="2" class="break">Open lab: meet the teams</td>
+              </tr>
+              <tr>
+                <th scope="row">15:00</th>
+                <td class="match">Final: Drone Obstacle Course</td>
+                <td class="match">Final: Sumo Bots</td>
+                <td colspan="2" class="break">Labs closed</td>
+              </tr>
+              <tr>
+                <th scope="row">16:30</th>
+                <td colspan="4" class="ceremony">Awards and closing ceremony</td>
+              </tr>
+            </tbody>
+
+            <tfoot>
+              <tr>
+                <th scope="row" colspan="2">Totals</th>
+                <td colspan="2">15 match sessions</td>
+                <td colspan="2">5 workshops</td>
+              </tr>
+            </tfoot>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <section id="register" class="section section-alt">
+      <div class="container container-narrow">
+        <h2>Register</h2>
+        <p class="section-intro">Registration closes on 31 January 2027. Fields marked with * are required.</p>
+
+        <form class="reg-form" method="get" action="#">
+
+          <fieldset class="form-group">
+            <legend>Your details</legend>
+            <div class="form-grid">
+              <div class="field">
+                <label for="full-name">Full name *</label>
+                <input type="text" id="full-name" name="name" autocomplete="name" minlength="3" required>
+              </div>
+              <div class="field">
+                <label for="email">Email *</label>
+                <input type="email" id="email" name="email" autocomplete="email" placeholder="you@example.com" required>
+                <p class="hint">We send your ticket to this address.</p>
+              </div>
+              <div class="field">
+                <label for="phone">Mobile number *</label>
+                <input type="tel" id="phone" name="phone" autocomplete="tel" pattern="07[0-9]{9}" placeholder="07501234567" required>
+                <p class="hint">11 digits starting with 07, no spaces.</p>
+              </div>
+              <div class="field">
+                <label for="category">Main competition *</label>
+                <select id="category" name="category" required>
+                  <option value="">Choose one&hellip;</option>
+                  <optgroup label="Autonomous robots">
+                    <option value="sumo">Sumo Bots</option>
+                    <option value="line">Line Follower</option>
+                    <option value="maze">Maze Solver</option>
+                  </optgroup>
+                  <optgroup label="Piloted robots">
+                    <option value="football">Robot Football</option>
+                    <option value="drone">Drone Obstacle Course</option>
+                  </optgroup>
+                  <optgroup label="Other">
+                    <option value="freestyle">Freestyle Showcase</option>
+                    <option value="none">I am not competing</option>
+                  </optgroup>
+                </select>
+              </div>
+              <div class="field field-wide">
+                <label for="team">Team or school name</label>
+                <input type="text" id="team" name="team">
+              </div>
+            </div>
+          </fieldset>
+
+          <fieldset class="form-group">
+            <legend>I am coming as a&hellip; *</legend>
+            <div class="tile-grid">
+              <div class="tile">
+                <input type="radio" id="role-competitor" name="role" value="competitor" required>
+                <label for="role-competitor">Competitor</label>
+              </div>
+              <div class="tile">
+                <input type="radio" id="role-spectator" name="role" value="spectator">
+                <label for="role-spectator">Spectator</label>
+              </div>
+              <div class="tile">
+                <input type="radio" id="role-volunteer" name="role" value="volunteer">
+                <label for="role-volunteer">Volunteer</label>
+              </div>
+            </div>
+          </fieldset>
+
+          <fieldset class="form-group">
+            <legend>Workshops I want to attend</legend>
+            <div class="tile-grid">
+              <div class="tile">
+                <input type="checkbox" id="ws-arduino" name="workshop" value="arduino">
+                <label for="ws-arduino">Arduino from zero</label>
+              </div>
+              <div class="tile">
+                <input type="checkbox" id="ws-print" name="workshop" value="3d-printing">
+                <label for="ws-print">3D printing a chassis</label>
+              </div>
+              <div class="tile">
+                <input type="checkbox" id="ws-pid" name="workshop" value="pid">
+                <label for="ws-pid">Sensors and PID control</label>
+              </div>
+              <div class="tile">
+                <input type="checkbox" id="ws-solder" name="workshop" value="soldering">
+                <label for="ws-solder">Soldering clinic</label>
+              </div>
+              <div class="tile">
+                <input type="checkbox" id="ws-vision" name="workshop" value="vision">
+                <label for="ws-vision">Computer vision</label>
+              </div>
+            </div>
+          </fieldset>
+
+          <fieldset class="form-group">
+            <legend>Anything else?</legend>
+            <div class="field">
+              <label for="notes">Notes for the organisers</label>
+              <textarea id="notes" name="notes" rows="4" placeholder="Dietary needs, wheelchair access, questions about the rules&hellip;"></textarea>
+            </div>
+            <div class="tile tile-consent">
+              <input type="checkbox" id="rules" name="rules" value="yes" required>
+              <label for="rules">I have read the competition rules and agree to follow them *</label>
+            </div>
+          </fieldset>
+
+          <div class="form-actions">
+            <button type="submit" class="btn btn-primary btn-submit">Register</button>
+            <p class="form-note">The button wakes up when every required field is filled in correctly.</p>
+          </div>
+        </form>
+      </div>
+    </section>
+
+    <section id="faq" class="section">
+      <div class="container container-narrow">
+        <h2>Frequently asked questions</h2>
+
+        <details class="faq" open>
+          <summary>How much does it cost?</summary>
+          <p>Nothing for spectators. Competing teams pay one fee of 25,000 IQD per team, which covers lunch on both days and a T-shirt for each member.</p>
+        </details>
+        <details class="faq">
+          <summary>Do I need my own robot?</summary>
+          <p>Only if you want to compete. The workshops provide all the kits and tools, and you can borrow a practice robot at the free practice tables on Friday afternoon.</p>
+        </details>
+        <details class="faq">
+          <summary>How many people can be in one team?</summary>
+          <p>Between two and five students. A team may enter more than one competition, but each robot can only be registered for one.</p>
+        </details>
+        <details class="faq">
+          <summary>Is there an age limit?</summary>
+          <p>Competitors must be between 14 and 26 years old on the first day. Spectators of any age are welcome; children under 12 must come with an adult.</p>
+        </details>
+      </div>
+    </section>
+
+    <section id="venue" class="section section-alt">
+      <div class="container">
+        <h2>Venue</h2>
+        <div class="venue-layout">
+          <div class="venue-info">
+            <address>
+              <strong>Main Sports Hall</strong><br>
+              College of Engineering<br>
+              Salahaddin University-Erbil<br>
+              Kirkuk Road, Erbil 44001<br>
+              Kurdistan Region, Iraq
+            </address>
+            <p>Parking is free at the south gate. City bus lines 3 and 7 stop two minutes from the entrance.</p>
+            <p>Questions? <a href="mailto:hello@zagrosrobotics.example">hello@zagrosrobotics.example</a></p>
+          </div>
+          <iframe class="venue-map" title="Map of Erbil showing the area around the venue" src="https://www.openstreetmap.org/export/embed.html?bbox=43.975%2C36.125%2C44.065%2C36.205&amp;layer=mapnik" loading="lazy"></iframe>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-columns">
+      <div class="footer-col">
+        <h2>Zagros Robotics Challenge</h2>
+        <p>A student-run tournament for anyone who likes building robots. 12 &ndash; 13 February 2027, Erbil.</p>
+      </div>
+      <div class="footer-col">
+        <h2>Explore</h2>
+        <ul>
+          <li><a href="#about">About</a></li>
+          <li><a href="#events">Events</a></li>
+          <li><a href="#schedule">Schedule</a></li>
+          <li><a href="#register">Register</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h2>Contact</h2>
+        <ul>
+          <li><a href="mailto:hello@zagrosrobotics.example">hello@zagrosrobotics.example</a></li>
+          <li><a href="tel:+9647500000000">+964 750 000 0000</a></li>
+          <li>Saturday to Thursday, 09:00 &ndash; 15:00</li>
+        </ul>
+      </div>
+    </div>
+    <p class="copyright">&copy; 2026 Zagros Robotics Challenge. A fictional event made for the Web Design course.</p>
+  </footer>
+
+  <a class="back-to-top" href="#top" aria-label="Back to top">&uarr; Top</a>
+
+</body>
+</html>
