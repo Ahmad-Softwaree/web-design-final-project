@@ -6,7 +6,8 @@
 
 - Generating the first full version of `index.html` and `css/style.css` from the assignment brief (the eight parts and the technical rules).
 - Writing the page content for the fictional event (Zagros Robotics Challenge 2027).
-- Drawing the SVG illustrations in `images/`.
+- Finding free stock photos on Pexels (free licence, credited in the page footer) and downloading them into `images/`, and downloading the open-source Geist Mono font into `fonts/`.
+- Converting the colour palette of my own website (ahmad-software.com) into the `oklch()` variables in `css/style.css`.
 - Testing the page at 360, 768 and 1280 px and in the light and dark themes, and taking the screenshots.
 
 **What I did myself:**
